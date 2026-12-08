@@ -68,22 +68,18 @@ A web application concept focused on simplifying student bus pass management in 
 - Computer Networks.
 - Cloud Computing and DevOps.
 ---
-## 📊 GitHub Statistics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=njayanth355-tech&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=njayanth355-tech&layout=compact&theme=tokyonight&hide_border=true)
 ---
-## 📈 Contribution Activity
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=njayanth355-tech&theme=tokyo-night)
+## 📊 GitHub Profile
+
+- 💻 Check out my repositories to explore my projects.
+- 🚀 Building practical software applications.
+- 📚 Continuously learning and improving my coding skills.
+
+🔗 [Explore My GitHub Repositories](https://github.com/njayanth355-tech?tab=repositories)
+
 ---
-## 🎯 My Goals
-- Build impactful software applications.
-- Strengthen problem-solving skills.
-- Develop real-world AI-powered applications.
-- Contribute to open-source projects.
-- Gain practical software development experience.
----
-## 🤝 Connect With Me
+## 🤝 Let's Connect
+
 [![GitHub](https://img.shields.io/badge/GitHub-njayanth355--tech-181717?style=for-the-badge&logo=github)](https://github.com/njayanth355-tech)
----
-### ⭐ Learning • Building • Innovating
-*Thanks for visiting my profile!*
+
+⭐ *Learning • Building • Innovating*
